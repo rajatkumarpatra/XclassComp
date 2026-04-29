@@ -1,0 +1,18 @@
+.counter-app {
+  padding: 1.5rem;
+}
+
+.counter-display {
+  margin: 0 0 1rem;
+}
+
+.counter-actions {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.counter-actions button {
+  font: inherit;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
